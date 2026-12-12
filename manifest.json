@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "AlethHealth",
+  "short_name": "AlethHealth",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eee7f5",
+  "theme_color": "#e6dcf2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
